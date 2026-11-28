@@ -1,0 +1,9 @@
+model,year,Equal opportunity gap,Equalized odds gap,Demographic parity gap,Predictive parity gap,Disparate impact ratio
+Raw,2019,0.157,0.157,0.164,0.028,0.802
+Raw,2023,0.198,0.198,0.225,0.045,0.72
+Raw,2024,0.238,0.238,0.262,0.038,0.674
+Raw,2025,0.236,0.236,0.256,0.043,0.687
+Corrected on 2019,2019,0.067,0.1,0.068,0.043,0.919
+Corrected on 2019,2023,0.128,0.128,0.161,0.045,0.801
+Corrected on 2019,2024,0.178,0.178,0.205,0.041,0.747
+Corrected on 2019,2025,0.154,0.154,0.181,0.041,0.778
